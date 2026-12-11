@@ -19,9 +19,9 @@
       <span> <!-- <a href="tp/jeuoie.pdf" target="_blank" class="underline"> Texte TP n°9 </a> --> 
 </span>
       <span>  <a href="tp/correctiontp1.py" target="_blank" download class="underline"> Correction </a>  </span> 
-	<span>  <a href="tp/correctiontp1bis.ipynb" target="_blank" download class="underline"> Correction </a>  </span>
-	<span>  <a href="tp/correctiontp2.py" target="_blank" download class="underline"> Correction </a>   </span>
-	<span> <!-- <a href="tp/correctiontp3.py" target="_blank" download class="underline"> Correction </a> --> </span>
+	<span>  <a href="tp/correctiontp1bis.ipynb" target="_blank" download class="underline"> Correction </a> </span>
+	<span>  <a href="tp/correctiontp2.py" target="_blank" download class="underline"> Correction </a>  </span>
+	<span>  <a href="tp/correctiontp3.py" target="_blank" download class="underline"> Correction </a>  </span>
 	<span> <!-- <a href="tp/correctiontp4.py" target="_blank" download class="underline"> Correction </a> --> </span>
 	<span> <!-- <a href="tp/correctiontp5.py" target="_blank" download class="underline"> Correction </a> --> </span>
 	<span> <!-- <a href="tp/correctiontp6.ipynb" target="_blank" download class="underline"> Correction </a> --> </span>
@@ -31,8 +31,8 @@
 
 	<span> <a href="tp/recaptp1.ipynb" target="_blank" download  class="underline"> Recap </a>  </span>
 	<span> <a href="tp/recaptp1bis.ipynb" target="_blank" download  class="underline"> Recap </a>  </span>
-	<span>  <a href="tp/recaptp2.ipynb" target="_blank" download  class="underline"> Recap </a> </span>
-	<span> <!-- <a href="tp/recap3.ipynb" target="_blank" download  class="underline"> Recap </a> --> </span>
+	<span> <a href="tp/recaptp2.ipynb" target="_blank" download  class="underline"> Recap </a> </span>
+	<span> <a href="tp/recaptp3.ipynb" target="_blank" download  class="underline"> Recap </a> </span>
 	<span> <!-- <a href="tp/recap4.ipynb" target="_blank" download  class="underline"> Recap </a> --> </span>
 	<span> <!-- <a href="tp/recap5.ipynb" target="_blank" download  class="underline"> Recap </a> --> </span>
 	<span>  </span>
